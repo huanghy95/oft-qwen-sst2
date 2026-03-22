@@ -1,0 +1,8 @@
+results/checkpoint-*/
+results/oft_model/
+results/logs/
+tmp_eval/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
